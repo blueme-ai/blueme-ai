@@ -1,6 +1,6 @@
 "use client"
 
-import { useEffect, useRef, useState } from "react"
+import { useEffect, useLayoutEffect, useRef, useState } from "react"
 import { CollectibleItem, ReviewLink } from "@/lib/data"
 import { isBoxTag } from "@/lib/tags"
 import { distinctNameJa } from "@/lib/insights"
@@ -34,6 +34,7 @@ export default function ItemModal({ item, onClose, onTagClick, onPrev, onNext, p
   const [shown, setShown] = useState(0)
   const [itemId, setItemId] = useState(item.id)
   const closeRef = useRef<HTMLButtonElement>(null)
+  const dialogRef = useRef<HTMLDialogElement>(null)
   const panelRef = useRef<HTMLDivElement>(null)
   const touch = useRef<{ x: number; y: number } | null>(null)
   const photos = [item.imageUrl, ...(item.images ?? [])]
@@ -51,8 +52,7 @@ export default function ItemModal({ item, onClose, onTagClick, onPrev, onNext, p
 
   useEffect(() => {
     const handler = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose()
-      else if (e.key === "ArrowLeft") onPrev?.()
+      if (e.key === "ArrowLeft") onPrev?.()
       else if (e.key === "ArrowRight") onNext?.()
     }
     window.addEventListener("keydown", handler)
@@ -62,10 +62,19 @@ export default function ItemModal({ item, onClose, onTagClick, onPrev, onNext, p
   useEffect(() => {
     const prev = document.body.style.overflow
     document.body.style.overflow = "hidden"
-    closeRef.current?.focus({ preventScroll: true })
     return () => {
       document.body.style.overflow = prev
     }
+  }, [])
+
+  // Native modal dialog: the browser makes the page inert, keeps focus inside and,
+  // on close(), returns focus to whatever opened it. close() must run before unmount.
+  useLayoutEffect(() => {
+    const dialog = dialogRef.current
+    if (!dialog) return
+    if (!dialog.open) dialog.showModal()
+    closeRef.current?.focus({ preventScroll: true })
+    return () => dialog.close()
   }, [])
 
   // Horizontal swipe on touch screens moves between items.
@@ -99,11 +108,19 @@ export default function ItemModal({ item, onClose, onTagClick, onPrev, onNext, p
   }
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm"
+    // The dialog itself is the full-screen dimmed layer, so a click on it (not the panel) closes.
+    <dialog
+      ref={dialogRef}
+      className="m-0 w-full max-w-none h-dvh max-h-none border-0 text-inherit open:flex items-center justify-center p-3 sm:p-4 bg-black/80 backdrop-blur-sm backdrop:bg-transparent"
       onClick={onClose}
-      role="dialog"
-      aria-modal="true"
+      onCancel={(e) => {
+        e.preventDefault()
+        onClose()
+      }}
+      // The browser may still close it on its own (e.g. Esc twice); keep React in sync.
+      onClose={() => {
+        if (dialogRef.current && !dialogRef.current.open) onClose()
+      }}
       aria-label={item.name}
     >
       <div
@@ -356,7 +373,7 @@ export default function ItemModal({ item, onClose, onTagClick, onPrev, onNext, p
           </div>
         </div>
       </div>
-    </div>
+    </dialog>
   )
 }
 
