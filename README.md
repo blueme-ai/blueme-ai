@@ -20,6 +20,25 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## 使用套件
+
+| 套件 | 版本 | 用途 |
+| --- | --- | --- |
+| cheerio | ^1.2.0 | 二手查詢指令文件有提到；程式碼目前沒有引用 |
+| lucide-react | ^1.21.0 | 圖示 |
+| next | 16.4.5 | 網站框架 |
+| react | 19.2.4 | 介面 |
+| react-dom | 19.2.4 | 介面 |
+| @tailwindcss/postcss | ^4 | Tailwind 編譯 |
+| eslint | ^10.15.0 | 程式檢查 |
+| eslint-config-next | 16.4.5 | Next.js 檢查規則 |
+| playwright | ^1.61.0 | 腳本用瀏覽器自動化 |
+| sharp | ^0.35.6 | 壓縮商品圖片（scripts/optimize-images.mjs） |
+| tailwindcss | ^4 | 樣式 |
+| typescript | ^6.0.3 | 型別檢查 |
+
+（型別套件 `@types/*` 不列出。）
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
