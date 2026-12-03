@@ -41736,4 +41736,28 @@ export const collection: CollectibleItem[] = [
       { title: "【ガンダムW EW】もはや動く武器庫！MGガンダムヘビーアームズEWが最高ｗ【フルプラ工場】", url: "https://www.youtube.com/watch?v=noqa-M2zsgI", lang: "ja" },
     ],
   },
+  {
+    id: "tf-agent-knight",
+    addedAt: "2026-12-03",
+    name: "Transformers Collaborative Knight Rider x Transformers Autobot Agent Knight",
+    nameJa: "Transformers Collaborative Knight Rider x Transformers Autobot Agent Knight",
+    series: "Knight Rider × Transformers",
+    character: "Agent Knight（K.I.T.T. / Pontiac Firebird Trans Am）",
+    manufacturer: "Hasbro",
+    scale: "約6.5吋（機器人形態）",
+    price: "US$49.99",
+    releaseDate: "2024年秋季（2024年7月30日開放預購）",
+    officialUrl: "https://hasbropulse.com/product/transformers-collaborative-knight-rider-x-transformers-autobot-agent-knight/F96535L00",
+    imageUrl: "/images/tf-agent-knight.jpg",
+    tags: ["Transformers", "トランスフォーマー", "Knight Rider", "ナイトライダー", "Agent Knight", "K.I.T.T.", "Hasbro", "Pontiac Firebird Trans Am"],
+    description: "Transformers與經典影集《霹靂遊俠（Knight Rider）》的聯名商品，屬於Hasbro「Transformers Collaborative」跨IP聯名系列，並呼應變形金剛40週年。原作中，人工智慧座車K.I.T.T.（Knight Industries Two Thousand）是一輛黑色Pontiac Firebird Trans Am，車頭中央有標誌性的紅色掃描燈，與駕駛麥可·奈特並肩對抗犯罪；本品將它重新詮釋為博派戰士「Agent Knight」，在不離開原作設定的前提下，把K.I.T.T.轉化成能夠變形的汽車人。\n\n本品約6.5吋（約16.5公分），可在機器人形態與Pontiac Trans Am車形態之間以22個步驟變形，配色忠實還原影集中的黑色車身，搭配藍色與灰色機器人部位及紅色細節。內建電子元件，兩種形態下都有音效、語音與車頭掃描燈效果，是Collaborative系列首次加入的電子功能，因此車頭部分不參與變形；附2把可在兩種形態掛載的武器，以及機器人形態專用的手腕通訊器配件（呼應麥可與K.I.T.T.通話的道具）。包裝採用G1風格紙盒並印有「Knight Rider × Transformers」2024聯名標章，建議年齡8歲以上，需另購3顆A76/LR44鈕扣電池，語音為英文。\n\n2024年7月30日在Hasbro Pulse及Fan Channel通路開放預購，原定價US$49.99，預定2024年秋季發售；目前官網已售罄，二手行情明顯高於原價，兼具影集粉絲收藏價值與變形金剛聯名系列的話題性。",
+    reviews: [
+      { title: "Knight Rider Agent Knight Review — Transformers Universe", url: "https://transformers-universe.com/index.php/en/reviews/other-toylines/collaborations/knight-rider-agent-knight", lang: "en" },
+      { title: "Transformers Collaborative Knight Rider — Black Plastic Life", url: "https://blackplasticlife.blogspot.com/2024/12/transformers-collaborative-knight-rider.html", lang: "en" },
+    ],
+    youtube: [
+      { title: "WOW! Transformers X Knight Rider AGENT KNIGHT Crossover K.I.T.T. Review", url: "https://www.youtube.com/watch?v=OhwvKG8KoUI", lang: "en" },
+      { title: "Knight Rider Collaborative Agent Knight: Thew's Awesome Transformers Reviews 278", url: "https://www.youtube.com/watch?v=OPmMZPkxEyY", lang: "en" },
+    ],
+  },
 ]
