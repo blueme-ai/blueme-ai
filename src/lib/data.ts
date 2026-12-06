@@ -41810,7 +41810,7 @@ export const collection: CollectibleItem[] = [
     height: "約21cm",
     officialUrl: "https://www.taito.co.jp/taito-prize/452093400",
     imageUrl: "/images/taito-amp-snow-miku-all-stars-2012.jpg",
-    tags: ["景品0001", "初音ミク", "雪ミク", "SNOW MIKU", "AMP＋", "TAITO", "景品"],
+    tags: ["初音ミク", "雪ミク", "SNOW MIKU", "AMP＋", "TAITO", "景品"],
     description: "TAITO「AMP＋」系列的「SNOW MIKU ALL STARS」企劃，以歷年雪ミク造型重新立體化，此為重現2012年度設計的「2012ver.」。藍白配色的毛絨滾邊外套搭配深藍百褶裙與過膝襪，單眼眨眼的開朗表情，肩頭與手上各停著一隻雪之妖精「シマエナガ」，並附雪花造型透明底座，高度還原當年度雪ミク的冬季氛圍。",
     reviews: [],
     youtube: [
