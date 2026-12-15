@@ -24,7 +24,6 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 | 套件 | 版本 | 用途 |
 | --- | --- | --- |
-| cheerio | ^1.2.0 | 二手查詢指令文件有提到；程式碼目前沒有引用 |
 | lucide-react | ^1.21.0 | 圖示 |
 | next | 16.4.5 | 網站框架 |
 | react | 19.2.4 | 介面 |
