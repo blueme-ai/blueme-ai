@@ -7345,6 +7345,37 @@ export const collection: CollectibleItem[] = [
     youtube: [],
   },
   {
+    id: "nendoroid-iris-2527",
+    addedAt: "2026-12-16",
+    name: "ねんどろいど アイリス",
+    nameJa: "ねんどろいど アイリス",
+    series: "この素晴らしい世界に祝福を！3（為美好的世界獻上祝福！3）",
+    character: "アイリス (Iris)",
+    manufacturer: "Good Smile Company",
+    scale: "ノンスケール",
+    price: "¥6,600（含稅）",
+    releaseDate: "2024年12月",
+    height: "約100mm",
+    officialUrl: "https://www.goodsmile.com/ja/product/35719/%E3%81%AD%E3%82%93%E3%81%A9%E3%82%8D%E3%81%84%E3%81%A9+%E3%82%A2%E3%82%A4%E3%83%AA%E3%82%B9",
+    imageUrl: "/images/nendoroid-iris-2527.jpg",
+    tags: ["この素晴らしい世界に祝福を！", "このすば", "アイリス", "ねんどろいど", "Good Smile Company", "黏土人", "No.2527"],
+    description: "《為美好的世界獻上祝福！》是暁なつめ原作的奇幻喜劇，主角佐藤和真與一群個性鮮明的夥伴在異世界展開冒險。艾莉絲（アイリス）是第三季動畫中登場的重要角色，是貝爾澤爾格王國的公主，對和真特別親近，劇中以「哥哥」稱呼他。本商品是 Good Smile Company 推出的第 2527 號黏土人，全高約 100mm，附專用台座，造型重現她白色連身洋裝搭配藍色腰帶、頭戴葡萄髮飾與綠色頭環、側邊辮子的外觀。表情零件有「裝模作樣」「笑臉」「撒嬌」三種，另有竹蜻蜓等選配零件，可擺出符合原作印象的可愛姿勢；本體不能自立，需使用附屬台座。原型製作為 Shichibee（松田模型），由黏土人製作團隊 Nendoron 協力製作。官方定價 6,600 日圓，2024 年 12 月發售，另有 Good Smile Company 官方商店限定的特典版本。",
+    reviews: [
+      {
+        title: "この素晴らしい世界に祝福を!3 ねんどろいど アイリス レビュー・評価 | 価格.com",
+        url: "https://review.kakaku.com/review/K0001637317/",
+        lang: "ja",
+      },
+    ],
+    youtube: [
+      {
+        title: "この素晴らしい世界に祝福を！3 ねんどろいど アイリス | ヨハネラブのアニメグッズ情報局",
+        url: "https://www.youtube.com/watch?v=OiemDkWCCyM",
+        lang: "ja",
+      },
+    ],
+  },
+  {
     id: "nendoroid-asuna-ichinose-2611",
     addedAt: "2026-07-01",
     name: "ねんどろいど 一之瀬アスナ",
