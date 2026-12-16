@@ -5169,6 +5169,42 @@ export const collection: CollectibleItem[] = [
     ],
   },
   {
+    id: "gsa-asuna-ichinose-bunny-game-playing",
+    addedAt: "2026-12-16",
+    name: "一之瀬アスナ(バニーガール) Game Playing Ver.",
+    nameJa: "一之瀬アスナ(バニーガール) Game Playing Ver.",
+    series: "ブルーアーカイブ（Blue Archive）",
+    character: "一之瀬アスナ",
+    manufacturer: "Good Smile Arts Shanghai / Good Smile Company",
+    scale: "1/7",
+    price: "¥22,000",
+    releaseDate: "2024年1月",
+    height: "約250mm",
+    officialUrl: "https://www.goodsmile.info/ja/product/13931",
+    imageUrl: "/images/gsa-asuna-ichinose-bunny-game-playing.jpg",
+    tags: ["ブルーアーカイブ", "一之瀬アスナ", "バニーガール", "Good Smile Arts Shanghai", "美少女フィギュア", "1/7", "POPQN"],
+    description: "《Blue Archive》以未來都市為舞台，玩家扮演「老師」帶領各學園的學生處理各種事件。一之瀨飛鳥（阿斯娜）是廣受歡迎的角色之一，這件兔女郎造型更是人氣繪師 POPQN 筆下的經典設定。本作由 Good Smile Arts Shanghai 以 1/7 比例立體化，與原作立繪不同，特別採用「Game Playing Ver.」，描繪阿斯娜坐在賭桌邊緣、單手拿著撲克牌、胸口也插著一張牌的姿態，眼神帶點挑逗又開朗的笑意，把角色在原作中活潑又帶點調皮的氣質呈現出來。桌面是綠色賭桌質感，擺上成疊的金幣與撲克牌，營造出賭場般的高級氛圍；金色大圓桌的台座本身也是整體設計的一部分。頭頂光環與兔耳、藍色亮面兔女郎服、黑絲襪與白手套的材質對比清楚。全高約 250mm，原型製作為 RXCC、彩色為 TAKI，原案設計為 Mx2J，插畫為 POPQN，官方定價 22,000 日圓，2024 年 1 月發售。同系列的 Max Factory 版阿斯娜兔女郎是另一件商品，擺出不同姿勢，兩者並非同一款，收藏時需要區分清楚。",
+    reviews: [
+      {
+        title: "グッドスマイルアーツ上海「ブルーアーカイブ -Blue Archive- 一之瀬アスナ(バニーガール) Game Playing Ver.」フィギュアレビュー | fig-memo",
+        url: "https://fig-memo.com/figurereview/68600/",
+        lang: "ja",
+      },
+    ],
+    youtube: [
+      {
+        title: "【美少女フィギュア】グッドスマイルアーツ上海「ブルーアーカイブ -Blue Archive- 一之瀬アスナ(バニーガール) Game Playing Ver.」【開封フィギュアレビュー】",
+        url: "https://www.youtube.com/watch?v=XY8ndcaYKw8",
+        lang: "ja",
+      },
+      {
+        title: "【SCALE】一之瀬アスナバニーガール Game Playing Ver【UNBOXING】 | tontype collection",
+        url: "https://www.youtube.com/watch?v=mu07nEd5NDw",
+        lang: "en",
+      },
+    ],
+  },
+  {
     id: "amakuni-rider-altria-alter-fgo",
     addedAt: "2026-06-26",
     name: "ライダー／アルトリア・ペンドラゴン〔オルタ〕",
